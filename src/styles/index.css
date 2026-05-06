@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Defining '--font-playfair' automatically creates 
+    the 'font-playfair' utility class.
+  */
+  --font-playfair: 'Playfair Display', serif;
+
+  /* 🎨 Brand/Accent Colors (The terracotta color) */
+  --color-brand: #d4a88c;
+  --color-brand-dark: #c49779; /* Used for hover states */
+
+  /* 📄 Backgrounds */
+  --color-canvas: #f5f0e8; /* Main app background */
+  --color-sidebar: #efe8dd; /* Sidebar background */
+  --color-surface: #ffffff; /* Cards/Message bubbles */
+  --color-surface-hover: #e5dbce; /* Hover state for items */
+
+  /* ✒️ Typography */
+  --color-ink: #5a4e48; /* Main text */
+  --color-ink-muted: #a39a95; /* Meta/Secondary text */
+
+  /* 10px with proper line-height */
+  --text-xss: 10px;
+  --text-xss--line-height: 14px;
+
+  /* 📏 Borders & Lines */
+  --color-line: #d8ccbd;
+
+  /* Overlay Color */
+  --color-overlay: #00000050;
+
+  /* 📱 Breakpoints - Starting with xs as default */
+  --breakpoint-xs: 30rem; /* 480px - Extra small devices */
+  --breakpoint-sm: 40rem; /* 640px - Small devices */
+  --breakpoint-md: 48rem; /* 768px - Medium devices */
+  --breakpoint-lg: 64rem; /* 1024px - Large devices */
+  --breakpoint-xl: 80rem; /* 1280px - Extra large devices */
+  --breakpoint-2xl: 96rem; /* 1536px - 2X large devices */
+}
+
+body {
+  @apply bg-canvas max-h-dvh min-h-dvh max-w-dvw min-w-dvw;
+}
+
+#root {
+  @apply h-full w-full;
+}

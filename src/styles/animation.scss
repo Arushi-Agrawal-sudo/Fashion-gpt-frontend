@@ -1,0 +1,181 @@
+@use './index.css';
+
+.animate-slide-cycle {
+  animation: slideCycle 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 3s;
+}
+
+@keyframes slideCycle {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.fashion-loader {
+  animation: glow 2s infinite ease-in-out;
+}
+
+/* Glow pulse animation */
+@keyframes glow {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+}
+
+/* Skeleton Shimmer Animation */
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: #e5dbce;
+  background: linear-gradient(
+    90deg,
+    #e5dbce 25%,
+    rgba(#a39a95, 0.5) 50%,
+    #e5dbce 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite linear;
+}
+
+.skeleton-shimmer-dark {
+  background: #5a4e48;
+  background: linear-gradient(
+    90deg,
+    #d8ccbd 25%,
+    rgba(#d4a88c, 0.25) 50%,
+    #d8ccbd 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite linear;
+}
+
+.image-shimmer {
+  background: linear-gradient(
+    -45deg,
+    #e5dbce 30%,
+    rgba(#a39a95, 0.5) 50%,
+    #e5dbce 70%
+  );
+  background-size: 300%;
+  animation: shimmer 3s infinite linear;
+}
+
+.image-shimmer-dark {
+  background: linear-gradient(
+    -45deg,
+    rgba(#d4a88c, 0.3) 40%,
+    rgba(#c49779, 0.5) 50%,
+    rgba(#d4a88c, 0.3) 60%
+  );
+  background-size: 300%;
+  animation: shimmer 3s infinite linear;
+}
+
+.collection-shimmer {
+  background: linear-gradient(-45deg, #999999 30%, #bcbcbc 50%, #a3a3a3 70%);
+  background-size: 300%;
+  animation: shimmer 4s infinite linear;
+}
+
+@keyframes fade-in {
+  from {
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+  }
+  to {
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+  }
+}
+@keyframes fade-out {
+  from {
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+  }
+  to {
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+  }
+}
+@keyframes slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slide-down {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.4s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+.animate-fade-out {
+  animation: fade-out 0.5s ease-out forwards;
+}
+
+@keyframes indeterminate {
+  0% {
+    transform: translateX(0) scaleX(0);
+  }
+  40% {
+    transform: translateX(0) scaleX(0.4);
+  }
+  100% {
+    transform: translateX(100%) scaleX(0.5);
+  }
+}
+
+.animate-intermediate {
+  transform-origin: 0% 50%;
+  animation: indeterminate 1s infinite linear;
+}
